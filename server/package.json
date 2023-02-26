@@ -1,0 +1,29 @@
+{
+    "name": "server",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "start": "node server/server.js",
+        "test": "jest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "eslint-plugin-security": "^1.4.0",
+        "supertest": "^6.1.6"
+    },
+    "dependencies": {
+        "compression": "^1.7.4",
+        "csvtojson": "^2.0.10",
+        "dotenv": "^10.0.0",
+        "express": "^4.17.1",
+        "jest": "^27.4.3",
+        "memory-cache": "^0.2.0",
+        "mongodb": "^4.2.1",
+        "node-cache": "^5.1.2",
+        "swagger-jsdoc": "^6.1.0",
+        "swagger-ui-express": "^4.2.0"
+    },
+    "description": ""
+}
